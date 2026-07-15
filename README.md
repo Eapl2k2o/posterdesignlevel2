@@ -31,6 +31,8 @@ o	Swimming Pool
 •	QR Code
 
 
+
+
 Constraints
 
 •	Design in Figma
